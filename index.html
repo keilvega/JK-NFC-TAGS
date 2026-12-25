@@ -1550,6 +1550,18 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
 @media(max-width:600px){.tc{width:214px;height:186px;border-radius:28px;gap:15px;padding:16px}.lg{height:66px}.lg img{height:60px}.lg.meta img{height:49px}.lg.claude img{height:65px}.lg.elevenlabs img{height:22px}.tc-t b{font-size:17px}.tc.sin b{font-size:20px}.tc-t span{font-size:13px}.tec-r{gap:14px;padding-right:14px}}
 @media(prefers-reduced-motion:reduce){.tec-r{animation:none}.tec{overflow-x:auto}}
 footer .mov{background:none;border:0;padding:12px 2px;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-decoration-color:rgba(194,189,180,.4);text-underline-offset:4px}footer .mov:hover{color:#F6F3EE}
+
+/* ---------- formatos con fondo contrario al de la pagina ---------- */
+.ton .hrail .fcard .pic::before{content:"";position:absolute;inset:0;background:var(--cl) center/cover;opacity:0;transition:opacity .6s}
+[data-theme="dark"] .ton .hrail .fcard .pic::before{opacity:1}
+.ton .hrail .fcard .pic{background-color:#33353a!important;box-shadow:0 34px 60px -30px rgba(24,24,30,.62)}
+[data-theme="dark"] .ton .hrail .fcard .pic{background-color:#e4e3e0!important;box-shadow:0 34px 60px -34px #000}
+.ton .fcard .pz .nfc-f,.ton .fcard .pz .nfc-b{filter:none}
+.ton .fcard .pz .nfc-s{opacity:1!important;filter:blur(5px);background:radial-gradient(closest-side,rgba(0,0,0,.85),rgba(0,0,0,.42) 55%,transparent)}
+[data-theme="dark"] .ton .fcard .pz .nfc-s{background:radial-gradient(closest-side,rgba(38,36,40,.60),rgba(38,36,40,.24) 55%,transparent)}
+.ton .fcard .rf{--ro:.16!important;--rb:3px!important}[data-theme="dark"] .ton .fcard .rf{--ro:.12!important;--rb:3.5px!important}
+.ton.est .fcard .rf{--ro:.07!important}
+.ton.loc .hrail .fcard .pic{--im:url(img/tono/loc_adh_n.webp);--cl:url(img/tono/loc_adh_b.webp)}.ton.loc .hrail .fcard.t2 .pic{--im:url(img/tono/loc_pie_n.webp);--cl:url(img/tono/loc_pie_b.webp)}.ton.loc .hrail .fcard.t3 .pic{--im:url(img/tono/loc_neg_n.webp);--cl:url(img/tono/loc_neg_b.webp)}.ton.loc .hrail .fcard.t4 .pic{--im:url(img/tono/loc_ig_n.webp);--cl:url(img/tono/loc_ig_b.webp)}
 </style><script>(function(){var m='',s;try{m=localStorage.getItem('jk_mov')||''}catch(e){}var q=/[?&]mov=(todo|suave)/.exec(location.search);if(q)m=q[1];s=m?m!=='todo':matchMedia('(prefers-reduced-motion:reduce)').matches;window.JKsuave=s;
 [].forEach.call(document.styleSheets,function(h){try{[].forEach.call(h.cssRules,function(r){if(r.media&&/reduced-motion/.test(r.media.mediaText))r.media.mediaText=s?'all':'not all'})}catch(e){}})})()</script></head>
 <body class="booting">
@@ -1809,7 +1821,7 @@ footer .mov{background:none;border:0;padding:12px 2px;font:inherit;color:inherit
 </section>
 
 <!-- ============ RESEÑAS: FORMATOS ============ -->
-<section class="sec" id="resenas">
+<section class="sec ton loc" id="resenas">
   <div class="shell">
     <div class="sec-head mid" data-rise>
       <p class="eyebrow" data-en="The formats">Los formatos</p>
