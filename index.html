@@ -4,11 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
+<script>/^#(por-dentro|nfc|como|servicio)$/.test(location.hash)&&location.replace("placas-nfc/"+location.hash)</script>
 <script>(function(){try{var t=localStorage.getItem("jk_theme");document.documentElement.setAttribute("data-theme",t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}catch(e){}})();</script>
 <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B0B0C" media="(prefers-color-scheme: dark)">
-<title>JK Signal Agency — Más reseñas de Google para su negocio</title>
-<meta name="description" content="Instalamos y mantenemos un sistema NFC que lleva a sus clientes directo al formulario de reseñas de Google. Costa Rica.">
+<title>JK Signal Agency: sitios web, reseñas y publicidad para negocios</title>
+<link rel="canonical" href="https://jksignalagency.net/">
+<meta name="description" content="Sitios web, reseñas de Google, SEO, visibilidad en IA, publicidad y automatización para negocios en Costa Rica. Contrate uno o todos los servicios.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -1562,6 +1564,72 @@ footer .mov{background:none;border:0;padding:12px 2px;font:inherit;color:inherit
 .ton .fcard .rf{--ro:.16!important;--rb:3px!important}[data-theme="dark"] .ton .fcard .rf{--ro:.12!important;--rb:3.5px!important}
 .ton.est .fcard .rf{--ro:.07!important}
 .ton.loc .hrail .fcard .pic{--im:url(img/tono/loc_adh_n.webp);--cl:url(img/tono/loc_adh_b.webp)}.ton.loc .hrail .fcard.t2 .pic{--im:url(img/tono/loc_pie_n.webp);--cl:url(img/tono/loc_pie_b.webp)}.ton.loc .hrail .fcard.t3 .pic{--im:url(img/tono/loc_neg_n.webp);--cl:url(img/tono/loc_neg_b.webp)}.ton.loc .hrail .fcard.t4 .pic{--im:url(img/tono/loc_ig_n.webp);--cl:url(img/tono/loc_ig_b.webp)}
+/* ---------- landing corta: cada servicio en una sola pantalla ---------- */
+.sec.cor{padding:76px 0}
+.cor .split{align-items:center}
+.cor .split p.baj{color:var(--muted);font-size:16.5px;line-height:1.55;margin:0}
+.pts{list-style:none;margin:22px 0 0;padding:0;display:grid}
+.pts li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:13px;padding:13px 0;border-top:1px solid var(--line);font-size:15.5px;line-height:1.5;color:var(--muted)}
+.pts li b{color:var(--ink);font-weight:650}
+.pts svg{width:24px;height:24px;margin-top:-1px}
+.pts circle{fill:var(--amber)}.pts path{fill:none;stroke:#1a1206;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.cor .cta-row{margin-top:24px}
+.cor .nota{color:var(--muted);font-size:14px;margin:14px 0 0}
+.anc{position:absolute;top:0;left:0;width:1px;height:1px}
+.sec.cor{position:relative}
+/* selector: un ejemplo a la vez */
+.dos .lug{display:none}.dos .lug.ve{display:block;animation:dosE .5s both}.dos .giros-n{display:none}.dos .giros-n.ve{display:block}
+@keyframes dosE{from{opacity:0}}
+.cor .lug[data-esc]{height:clamp(420px,42vw,560px)}
+/* la imagen de las placas */
+.sec .split-vis.plas,.sec.paper .split-vis.plas{display:block;padding:12px;min-height:0}.plas::before{display:none!important}
+.plas-i{position:relative;aspect-ratio:7/5.4;border-radius:24px;overflow:hidden;background:#33353a url(img/tono/loc_neg_n.webp) 50% 78%/cover;isolation:isolate}
+.plas-i::before{content:"";position:absolute;inset:0;background:url(img/tono/loc_neg_b.webp) 50% 78%/cover;opacity:0;transition:opacity .6s;z-index:-1}[data-theme="dark"] .plas-i::before{opacity:1}
+.plas-i img{position:absolute;height:auto}.plas-i .a{width:37%;left:15.5%;bottom:12%}.plas-i .b{width:36%;left:53%;bottom:10.5%}
+.plas-i i{position:absolute;height:5%;border-radius:50%;filter:blur(6px);background:radial-gradient(closest-side,rgba(0,0,0,.8),rgba(0,0,0,.35) 60%,transparent)}[data-theme="dark"] .plas-i i{background:radial-gradient(closest-side,rgba(38,36,40,.6),rgba(38,36,40,.22) 60%,transparent)}
+.plas-i i.a1{left:15%;width:39%;bottom:9.3%}.plas-i i.b1{left:53%;width:36%;bottom:7.8%}
+@media(max-width:900px){.sec.cor{padding:58px 0}.cor .split{gap:26px}}
+@media(max-width:600px){
+  .sec.cor{padding:32px 0}.cor .split{gap:20px}
+  .cor h2{font-size:clamp(23px,6.6vw,27px);line-height:1.16;margin-bottom:10px}.cor .eyebrow{margin-bottom:8px}
+  .cor .split p.baj{font-size:15px;line-height:1.5}
+  .pts{margin-top:14px}.pts li{padding:9px 0;font-size:14.4px;line-height:1.44;gap:11px;grid-template-columns:20px minmax(0,1fr)}.pts svg{width:20px;height:20px;margin-top:0}
+  .cor .cta-row{margin-top:14px;gap:9px}.cor .cta-row .btn{flex:1 1 auto;justify-content:center;padding:13px 14px;font-size:14.4px}
+  .cor .nota{font-size:13px;margin-top:8px}
+  .sec.cor .lug[data-esc],.dos .lug[data-esc]{height:344px;--z:1.3}.sec.cor .lug[data-esc="geo"]{--z:1.18}
+  .cor .split-vis.esc .giros{margin-top:12px}.cor .split-vis.esc .giros-n{margin-top:9px;font-size:12px;letter-spacing:-.005em}.cor .par{flex-wrap:nowrap;gap:7px}.cor .par .btn{padding:13px 9px;font-size:13.3px;white-space:nowrap}.cor .split-vis:not(.esc):not(.plas){padding:20px 14px 18px;min-height:0}.cor .case{margin-top:14px}.cor .split-vis.esc{padding-bottom:12px!important}
+  .cor .trab{transform-origin:50% 0}
+  .cor .case{font-size:13.4px}
+  .plas-i{aspect-ratio:7/5;border-radius:19px}.sec .split-vis.plas,.sec.paper .split-vis.plas{padding:8px}
+  #antes-despues{padding:38px 0}#contacto{padding-top:44px}
+}
+/* pagina de placas: portada corta */
+.hero.breve{padding-bottom:20px}
+.hero.breve .carousel{height:auto}
+.vuelve{display:inline-flex;align-items:center;gap:7px;min-height:44px;color:var(--ink);font:600 14.5px var(--body,Inter,sans-serif);text-decoration:none}.vuelve svg{width:17px;height:17px}.vuelve:hover{text-decoration:underline;text-underline-offset:4px}
+.hero.breve .vuelve{margin:2px 0 4px}
+@media(max-width:600px){.slide.sv-rev .mun .pl.m>picture{transform:scale(1.06);transform-origin:50% 67%}.hero.breve .slide{padding-bottom:30px!important}}
+@media(min-width:961px){.hero.breve .vuelve{margin:16px 0 8px 8px}}
+
+.tras-ej{margin:26px 0 0;text-align:center}@media(max-width:600px){.tras-ej .btn{width:100%;justify-content:center}}
+
+/* ============ BOTONES DELGADOS: una sola medida en todas las paginas ============ */
+.btn.btn.btn,.slide .cta-row .btn.btn,.cor .cta-row .btn.btn,.cor .par .btn.btn{min-height:0;height:46px;padding:0 24px;font-size:14.8px;line-height:1;font-weight:600;gap:8px;position:relative;align-items:center}
+.btn.btn.btn::after{content:"";position:absolute;inset:-2px 0;border-radius:inherit}
+.close .btn.btn.btn{height:50px;padding:0 28px;font-size:15.4px}
+.t-ag .btn.btn.btn{height:50px;padding:0 22px;font-size:15px}
+.btn-solid.btn-solid,[data-theme="dark"] .btn-solid.btn-solid,.slide .btn-solid.btn-solid,.hcta .btn.btn,.close .btn-solid.btn-solid{
+  background:linear-gradient(180deg,rgba(255,255,255,.24),rgba(255,255,255,.04) 50%,rgba(0,0,0,.08)),var(--bb);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.42),inset 0 0 0 1px rgba(255,255,255,.10),0 8px 16px -11px var(--bglow)}
+.t-ver.t-ver{height:48px;min-height:0;padding-top:0;padding-bottom:0;font-size:14.6px}
+@media(max-width:600px){
+  .btn.btn.btn,.slide .cta-row .btn.btn,.cor .cta-row .btn.btn{padding:0 19px;font-size:14.4px}
+  .slide .cta-row .btn.btn.btn{padding:0 9px;font-size:13.6px}.cor .par .btn.btn.btn{padding:0 9px;font-size:13.2px}
+  .close .btn.btn.btn{height:48px;padding:0 25px;font-size:15px}.t-ag .btn.btn.btn{height:49px;padding:0 18px}
+}
+@media(max-width:600px){.cor .cta-row .btn.btn.btn:only-child,.tras-ej .btn.btn.btn{flex:0 0 auto;width:auto;padding:0 24px}}
+@media(max-width:379px){.slide .cta-row .btn.btn.btn{font-size:12.6px;padding:0 7px}.cor .par .btn.btn.btn{font-size:12.4px;padding:0 6px}.t-ag .btn.btn.btn{padding:0 14px;font-size:14px;gap:6px}}
+.dots button{position:relative}.dots button::after{content:"";position:absolute;inset:-15px -4px}
 </style><script>(function(){var m='',s;try{m=localStorage.getItem('jk_mov')||''}catch(e){}var q=/[?&]mov=(todo|suave)/.exec(location.search);if(q)m=q[1];s=m?m!=='todo':matchMedia('(prefers-reduced-motion:reduce)').matches;window.JKsuave=s;
 [].forEach.call(document.styleSheets,function(h){try{[].forEach.call(h.cssRules,function(r){if(r.media&&/reduced-motion/.test(r.media.mediaText))r.media.mediaText=s?'all':'not all'})}catch(e){}})})()</script></head>
 <body class="booting">
@@ -1633,10 +1701,10 @@ footer .mov{background:none;border:0;padding:12px 2px;font:inherit;color:inherit
           <div>
             <span class="pill" data-en="★ Google Reviews">★ Reseñas de Google</span>
             <h1 data-en="Your happy customers skip the review out of &lt;mark&gt;laziness&lt;/mark&gt;, not lack of goodwill.">Sus clientes contentos no dejan reseña por <mark>pereza</mark>, no por falta de ganas.</h1>
-            <p class="lede" data-en="We install plaques that take them straight to the star form with a single tap. We set it up, keep it running and report the results every month.">Instalamos placas que los llevan directo al formulario de estrellas con solo acercar el teléfono. Lo dejamos funcionando, lo mantenemos vivo y le reportamos cada mes.</p>
+            <p class="lede" data-en="Plaques that take them straight to the star form just by bringing the phone close.">Placas que los llevan directo al formulario de estrellas con solo acercar el teléfono.</p>
             <div class="cta-row">
-              <a class="btn btn-solid" href="#resenas" data-en="See the formats">Ver los formatos</a>
-              <a class="btn btn-line" href="#como" data-en="How it works">Cómo funciona</a>
+              <a class="btn btn-solid" href="placas-nfc/#resenas" data-en="See the formats">Ver los formatos</a>
+              <a class="btn btn-line" href="placas-nfc/#como" data-en="How it works">Cómo funciona</a>
             </div>
           </div>
           <div class="shot"></div>
@@ -1646,9 +1714,9 @@ footer .mov{background:none;border:0;padding:12px 2px;font:inherit;color:inherit
           <div>
             <span class="pill" data-en="Websites">Sitios web</span>
             <h2 data-en="A website your customers actually &lt;mark&gt;want to use&lt;/mark&gt;.">Una página que sus clientes de verdad <mark>quieran usar</mark>.</h2>
-            <p class="lede" data-en="Built for the phone first, loading in seconds, saying clearly what you do and how to reach you. Designed, written and kept running by us.">Pensada primero para el teléfono, que carga en segundos y deja claro qué hace su negocio y cómo contactarlo. Diseñada, escrita y mantenida por nosotros.</p>
+            <p class="lede" data-en="Built for the phone first: fast, clear and with your WhatsApp one tap away.">Pensada primero para el teléfono: rápida, clara y con su WhatsApp a mano.</p>
             <div class="cta-row">
-              <a class="btn btn-solid" href="#web" data-en="See what we build">Ver lo que hacemos</a>
+              <a class="btn btn-solid" href="#antes-despues" data-en="See what we build">Ver lo que hacemos</a>
               <a target="_blank" rel="noopener" data-wa-en="https://wa.me/50662984906?text=Hi%2C%20I%27m%20interested%20in%20a%20website%20for%20my%20business." class="btn btn-line" href="https://wa.me/50662984906?text=Hola%2C%20me%20interesa%20una%20p%C3%A1gina%20web%20para%20mi%20negocio." data-en="Let's talk">Hablemos</a>
             </div>
           </div>
@@ -1659,7 +1727,7 @@ footer .mov{background:none;border:0;padding:12px 2px;font:inherit;color:inherit
           <div>
             <span class="pill" data-en="SEO &amp; GEO">SEO y GEO</span>
             <h2 data-en="Be the answer — on Google &lt;mark&gt;and&lt;/mark&gt; when someone asks an AI.">Ser la respuesta: en Google <mark>y</mark> cuando alguien le pregunta a una IA.</h2>
-            <p class="lede" data-en="Positioning gets you found by whoever is searching right now, without paying per click. And GEO puts your business among the names an assistant lists when it's asked for a recommendation.">El posicionamiento hace que lo encuentre quien está buscando ahora mismo, sin pagar por clic. Y el GEO mete su negocio entre los nombres que un asistente menciona cuando le piden una recomendación.</p>
+            <p class="lede" data-en="We work so that people already looking for what you sell find you.">Trabajamos para que lo encuentre quien ya está buscando lo que usted vende.</p>
             <div class="cta-row">
               <a class="btn btn-solid" href="#seo" data-en="See how we do it">Ver cómo lo hacemos</a>
               <a class="btn btn-line" href="#geo" data-en="What GEO is">Qué es el GEO</a>
@@ -1672,7 +1740,7 @@ footer .mov{background:none;border:0;padding:12px 2px;font:inherit;color:inherit
           <div>
             <span class="pill" data-en="AI &amp; automation">Automatización con IA</span>
             <h2 data-en="An assistant that &lt;mark&gt;answers at 11 pm&lt;/mark&gt;, when you've already closed.">Un asistente que <mark>contesta a las 11 de la noche</mark>, cuando usted ya cerró.</h2>
-            <p class="lede" data-en="We connect an agent to your WhatsApp that answers the usual questions, takes bookings and schedules appointments. When it needs a person, it hands the conversation to you.">Conectamos a su WhatsApp un agente que responde las preguntas de siempre, toma reservas y agenda citas. Cuando hace falta una persona, le pasa la conversación a usted.</p>
+            <p class="lede" data-en="It answers questions, books appointments and hands you the conversation when it should.">Responde preguntas, agenda citas y le pasa la conversación cuando hace falta.</p>
             <div class="cta-row">
               <a class="btn btn-solid" href="#ia" data-en="See what it does">Ver qué hace</a>
               <a target="_blank" rel="noopener" data-wa-en="https://wa.me/50662984906?text=Hi%2C%20I%27m%20interested%20in%20the%20AI%20WhatsApp%20assistant." class="btn btn-line" href="https://wa.me/50662984906?text=Hola%2C%20me%20interesa%20el%20asistente%20de%20WhatsApp%20con%20IA." data-en="Let's talk">Hablemos</a>
@@ -1685,7 +1753,7 @@ footer .mov{background:none;border:0;padding:12px 2px;font:inherit;color:inherit
           <div>
             <span class="pill" data-en="Meta &amp; Google Ads">Meta y Google Ads</span>
             <h2 data-en="We make the content &lt;mark&gt;and&lt;/mark&gt; run the ads.">Creamos el contenido <mark>y</mark> manejamos la pauta.</h2>
-            <p class="lede" data-en="Photo, short video and copy produced by us, then run on Facebook and Instagram. Every month you get the plain numbers: what was spent, what came back, what changes next.">Foto, video corto y textos producidos por nosotros, y la inversión manejada en Facebook e Instagram. Cada mes recibe los números claros: qué se gastó, qué entró y qué se cambia.</p>
+            <p class="lede" data-en="Photo, video and copy, with clear numbers every month.">Foto, video y textos, con números claros cada mes.</p>
             <div class="cta-row">
               <a class="btn btn-solid" href="#campanas" data-en="See how we work">Ver cómo trabajamos</a>
               <a target="_blank" rel="noopener" data-wa-en="https://wa.me/50662984906?text=Hi%2C%20I%27m%20interested%20in%20Meta%20and%20Google%20advertising." class="btn btn-line" href="https://wa.me/50662984906?text=Hola%2C%20me%20interesa%20la%20publicidad%20en%20Meta%20y%20Google." data-en="Let's talk">Hablemos</a>
@@ -1720,7 +1788,7 @@ footer .mov{background:none;border:0;padding:12px 2px;font:inherit;color:inherit
       <p data-en="You can hire one or all of them. They fit together, but none of them depends on the others.">Puede contratar uno o todos. Se acoplan entre sí, pero ninguno depende de los demás.</p>
     </div>
     <div class="svc">
-      <a class="scard" href="#web" style="--c:#4285F4" data-rise>
+      <a class="scard" href="#antes-despues" style="--c:#4285F4" data-rise>
         <span class="fo" data-e="web"><img src="img/serv/web_c.webp" alt="" width="1400" height="778" loading="lazy" decoding="async"><img class="os" src="img/serv/web_o.webp" alt="" width="1400" height="778" loading="lazy" decoding="async"></span>
         <h3 data-en="Websites">Sitios web</h3>
         <p data-en="Fast, mobile-first pages that say what you do and make it easy to write to you.">Páginas rápidas, pensadas para el teléfono, que dicen qué hace y facilitan que le escriban.</p>
@@ -1738,7 +1806,7 @@ footer .mov{background:none;border:0;padding:12px 2px;font:inherit;color:inherit
         <p data-en="Being the business the AI names when someone asks it for a recommendation.">Ser el negocio que la IA menciona cuando alguien le pide una recomendación.</p>
         <span class="more"><span data-en="See more">Ver más</span><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span>
       </a>
-      <a class="scard" href="#resenas" style="--c:#F4B000;--on-c:#0D0D0D" data-rise>
+      <a class="scard" href="placas-nfc/" style="--c:#F4B000;--on-c:#0D0D0D" data-rise>
         <span class="fo" data-e="res"><img src="img/serv/res_c.webp" alt="" width="1400" height="778" loading="lazy" decoding="async"><img class="os" src="img/serv/res_o.webp" alt="" width="1400" height="778" loading="lazy" decoding="async"></span>
         <h3 data-en="Google reviews">Reseñas de Google</h3>
         <p data-en="NFC plaques that take the customer straight to the star form, installed and kept alive by us.">Placas NFC que llevan al cliente directo al formulario de estrellas, instaladas y mantenidas por nosotros.</p>
@@ -1761,16 +1829,15 @@ footer .mov{background:none;border:0;padding:12px 2px;font:inherit;color:inherit
 </section>
 
 <!-- ============ SITIOS WEB ============ -->
-<section class="sec paper" id="web">
+<section class="sec cor paper" id="web">
   <div class="shell">
-    <div class="split">
+    <div class="split ">
       <div data-rise>
         <p class="eyebrow" data-en="Websites">Sitios web</p>
         <h2 data-en="Most businesses don't need a big website. They need one that works.">La mayoría de negocios no necesita un sitio grande. Necesita uno que funcione.</h2>
-        <p style="color:var(--muted);font-size:16.5px" data-en="Nine out of ten people will open it from a phone, standing in the street, with one hand. That's the version we design first; the desktop one comes after.">Nueve de cada diez personas lo van a abrir desde el teléfono, de pie en la calle y con una sola mano. Esa es la versión que diseñamos primero; la de computadora viene después.</p>
-        <div class="cta-row" style="margin-top:30px">
-          <a target="_blank" rel="noopener" data-wa-en="https://wa.me/50662984906?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20website." class="btn btn-solid" href="https://wa.me/50662984906?text=Hola%2C%20quisiera%20una%20cotizaci%C3%B3n%20para%20una%20p%C3%A1gina%20web." data-en="Ask for a quote">Pedir una cotización</a>
-        </div>
+        <p class="baj" data-en="We design it for the phone first and make it clear what your business does and how to reach you.">Lo diseñamos primero para el teléfono y dejamos claro qué hace su negocio y cómo contactarlo.</p>
+        <ul class="pts"><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7.4 12.4l3.1 3.1 6.2-6.6"/></svg><span data-en="&lt;b&gt;Your own design:&lt;/b&gt; your colors, your photos and your way of speaking."><b>Diseño propio:</b> sus colores, sus fotos y su forma de hablar.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7.4 12.4l3.1 3.1 6.2-6.6"/></svg><span data-en="&lt;b&gt;Fast and wired to WhatsApp:&lt;/b&gt; the button opens the chat with the message already written."><b>Rápido y conectado a WhatsApp:</b> el botón abre el chat con el mensaje ya escrito.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7.4 12.4l3.1 3.1 6.2-6.6"/></svg><span data-en="&lt;b&gt;Always up to date:&lt;/b&gt; with the maintenance plan, you write to us and we change it."><b>Siempre al día:</b> con el plan de mantenimiento, usted nos escribe y lo cambiamos.</span></li></ul>
+        <div class="cta-row par"><a target="_blank" rel="noopener" data-wa-en="https://wa.me/50662984906?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20website." class="btn btn-solid" href="https://wa.me/50662984906?text=Hola%2C%20quisiera%20una%20cotizaci%C3%B3n%20para%20una%20p%C3%A1gina%20web." data-en="Ask for a quote">Pedir una cotización</a><a class="btn btn-line" href="sitios-web/" data-en="See the plans">Ver los planes</a></div>
       </div>
       <div class="split-vis" style="--halo:rgba(66,133,244,.22)" data-rise>
         <div class="trab">
@@ -1781,19 +1848,9 @@ footer .mov{background:none;border:0;padding:12px 2px;font:inherit;color:inherit
           <div class="trab-f"><img src="img/trabajo/iphone-movil.webp" data-nav="img/trabajo/iphone-movil-navidad.webp" width="518" height="1100" loading="lazy" decoding="async" alt="La misma página en el teléfono"></div>
         </div>
         <p class="case"><span class="case-tag" data-en="Selected work">Trabajo seleccionado</span>
-        <span data-en="&lt;b&gt;Vierundsechzig Peptides&lt;/b&gt; · Research peptide catalogue with a technical product sheet, multi-language, light and dark modes. Design, development and maintenance by JK Signal Agency. &lt;a href=&quot;https://vierundsechzigpeptides.com/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Open the site&lt;/a&gt;"><b>Vierundsechzig Peptides</b> · Catálogo de péptidos de investigación con ficha técnica por producto, dos idiomas y modo claro y oscuro. Diseño, desarrollo y mantenimiento de JK Signal Agency. <a href="https://vierundsechzigpeptides.com/" target="_blank" rel="noopener">Ver el sitio</a></span></p>
+<span data-en="&lt;b&gt;Vierundsechzig Peptides&lt;/b&gt; · Catalogue with a technical sheet per product, in two languages. &lt;a href=&quot;https://vierundsechzigpeptides.com/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Open the site&lt;/a&gt;"><b>Vierundsechzig Peptides</b> · Catálogo con ficha técnica por producto, en dos idiomas. <a href="https://vierundsechzigpeptides.com/" target="_blank" rel="noopener">Ver el sitio</a></span></p>
       </div>
     </div>
-    <div class="caps caps-row" data-rise>
-          <div class="cap"><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-            <div><b data-en="Designed, not templated">Diseño propio, no plantilla</b><span data-en="Your colors, your photos, your way of speaking. It shouldn't look like the other five in your line of work.">Sus colores, sus fotos, su forma de hablar. No debería parecerse a los otros cinco de su rubro.</span></div></div>
-          <div class="cap"><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-            <div><b data-en="Loads in seconds">Carga en segundos</b><span data-en="Compressed images and clean code. A slow page loses the visitor before they read the first line.">Imágenes comprimidas y código limpio. Una página lenta pierde a la visita antes de la primera línea.</span></div></div>
-          <div class="cap"><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-            <div><b data-en="Wired to WhatsApp">Conectada a WhatsApp</b><span data-en="The button that matters opens a chat with the message already written. No forms nobody ever reads.">El botón que importa abre un chat con el mensaje ya escrito. Sin formularios que nadie lee.</span></div></div>
-          <div class="cap"><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-            <div><b data-en="We keep it up to date">Nosotros la mantenemos</b><span data-en="Prices, hours, new photos or a whole new section. You write to us and we change it.">Precios, horarios, fotos nuevas o una sección entera. Usted nos escribe y lo cambiamos.</span></div></div>
-        </div>
   </div>
 </section>
 
@@ -1803,7 +1860,7 @@ footer .mov{background:none;border:0;padding:12px 2px;font:inherit;color:inherit
     <div class="sec-head mid" data-rise>
       <p class="eyebrow" data-en="Before and after">Antes y después</p>
       <h2 data-en="Same business. Which one would you buy from?">El mismo negocio. ¿En cuál compraría usted?</h2>
-      <p data-en="Pick a business and drag the line. The business is the same; what changes is how easy it is to trust and to buy.">Escoja un negocio y mueva la línea. El negocio es el mismo; lo que cambia es qué tan fácil es confiar y comprar.</p>
+      <p data-en="Pick a business and drag the line.">Escoja un negocio y mueva la línea.</p>
     </div>
     <div class="adv-t" id="advT" role="group" aria-label="Escoja un negocio" data-rise><button type="button" aria-pressed="true" data-en="Bakery">Repostería</button><button type="button" aria-pressed="false" data-en="Tours">Tours</button><button type="button" aria-pressed="false" data-en="Furniture">Muebles</button><button type="button" aria-pressed="false" data-en="Barbershop">Barbería</button><button type="button" aria-pressed="false" data-en="Perfumes">Perfumes</button></div>
     <div class="adv" data-rise><div class="adv-m" id="ad">
@@ -1817,286 +1874,76 @@ footer .mov{background:none;border:0;padding:12px 2px;font:inherit;color:inherit
     </div>
     <div class="adv-b" role="group" aria-label="Ver antes o después"><button type="button" id="advA" aria-pressed="false" data-en="Before">Antes</button><button type="button" id="advD" aria-pressed="false" data-en="After">Después</button><a class="adv-ir" href="demo/perfumes/index.html" hidden data-en="Open the live store">Entrar a la tienda y probarla</a></div></div>
     <p class="adv-nota" data-en="Dulce Antojo, Sendero Vivo, Taller Roble, Casa Filo and Velada are sample businesses we designed for this demo. Perfume brands belong to their owners. Photos: Freepik, product photos and AI-generated images.">Dulce Antojo, Sendero Vivo, Taller Roble, Casa Filo y Velada son negocios de ejemplo que diseñamos para esta demostración. Las marcas de perfumes son de sus dueños. Fotos: Freepik, fotos de producto e imágenes creadas con IA.</p>
-  </div>
+  <p class="tras-ej"><a class="btn btn-solid" href="sitios-web/" data-en="See the website plans">Ver los planes de páginas web</a></p></div>
 </section>
 
 <!-- ============ RESEÑAS: FORMATOS ============ -->
-<section class="sec ton loc" id="resenas">
+<section class="sec cor paper" id="resenas">
   <div class="shell">
-    <div class="sec-head mid" data-rise>
-      <p class="eyebrow" data-en="The formats">Los formatos</p>
-      <h2 data-en="Every point of contact has its own format.">Cada punto de contacto tiene su formato.</h2>
-      <p data-en="A restaurant's checkout counter is not the same as a dining table or a clinic's front desk. We tell you which one goes where, and why.">No es el mismo lugar la caja de una soda que la mesa de un restaurante o el mostrador de una clínica. Le decimos cuál va dónde y por qué.</p>
-    </div>
-    </div>
-
-    <div class="hwrap" id="hwrap">
-      <div class="hrail" id="hrail">
-      <div class="fcard">
-        <div class="pic"><div class="rf" aria-hidden="true"><div class="nfc "><span class="nfc-s"></span><div class="nfc-lev"><div class="nfc-rot"><span class="nfc-c" style="transform:translateZ(calc(var(--e)*-0.7))"></span><span class="nfc-c" style="transform:translateZ(calc(var(--e)*0))"></span><span class="nfc-c" style="transform:translateZ(calc(var(--e)*0.7))"></span><span class="nfc-b"><i></i></span><span class="nfc-f"><i></i></span></div></div></div></div><div class="pz"><div class="nfc " data-gira role="img" aria-label="Placa adhesiva NFC de reseñas de Google girando en 3D"><span class="nfc-s"></span><div class="nfc-lev"><div class="nfc-rot"><span class="nfc-c" style="transform:translateZ(calc(var(--e)*-0.7))"></span><span class="nfc-c" style="transform:translateZ(calc(var(--e)*0))"></span><span class="nfc-c" style="transform:translateZ(calc(var(--e)*0.7))"></span><span class="nfc-b"><i></i></span><span class="nfc-f"><i></i></span></div></div></div></div></div>
-        <div class="fbody">
-          <p class="ftag" data-en="Format 01">Formato 01</p>
-          <h3 data-en="Adhesive plaque">Placa adhesiva</h3>
-          <p data-en="Sticks to the counter, the window or right beside the card reader. It's the highest-volume format because it sits exactly where the customer pays.">Se pega en la caja, en el vidrio o junto al datáfono. Es el formato de más volumen porque queda justo en el momento en que el cliente paga.</p>
-        </div>
+    <div class="split flip">
+      <div data-rise>
+        <p class="eyebrow" data-en="Google reviews">Reseñas de Google</p>
+        <h2 data-en="Leaving a review takes six steps. With the plaque, one.">Dejar una reseña toma seis pasos. Con la placa, uno.</h2>
+        <p class="baj" data-en="The customer brings their phone close and the star form opens. Nothing to install. If the phone can't read NFC, the plaque's QR code does the same job.">El cliente acerca el teléfono y se abre el formulario de estrellas. Sin instalar nada. Si el teléfono no lee NFC, el código QR de la placa hace lo mismo.</p>
+        <ul class="pts"><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7.4 12.4l3.1 3.1 6.2-6.6"/></svg><span data-en="We install it and test it at your business.">La instalamos y la probamos en su local.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7.4 12.4l3.1 3.1 6.2-6.6"/></svg><span data-en="Your team learns the short line to mention it.">Su equipo aprende la frase corta para mencionarla.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7.4 12.4l3.1 3.1 6.2-6.6"/></svg><span data-en="If you want, we review your feedback with the monthly service.">Si quiere, revisamos sus opiniones con el servicio mensual.</span></li></ul>
+        <div class="cta-row par"><a class="btn btn-solid" href="placas-nfc/" data-en="See the NFC plaques">Ver las placas NFC</a><a target="_blank" rel="noopener" data-wa-en="https://wa.me/50662984906?text=Hi%2C%20I%27m%20interested%20in%20the%20NFC%20plaques%20for%20Google%20reviews." class="btn btn-line" href="https://wa.me/50662984906?text=Hola%2C%20me%20interesan%20las%20placas%20NFC%20para%20rese%C3%B1as%20de%20Google." data-en="Talk to us on WhatsApp">Hablemos por WhatsApp</a></div>
       </div>
-      <div class="fcard t2">
-        <div class="pic"><div class="rf" aria-hidden="true"><div class="dsp"><span class="nfc-s"></span><div class="nfc-lev"><div class="d-rot"><div class="d-pan"><span class="d-c" style="transform:translateZ(calc(var(--e)*-0.6))"></span><span class="d-c" style="transform:translateZ(calc(var(--e)*0))"></span><span class="d-c" style="transform:translateZ(calc(var(--e)*0.6))"></span><span class="d-b"></span><span class="d-f"><i></i></span></div><div class="d-base"><span class="d-e a"></span><span class="d-e l"></span><span class="d-e r"></span><span class="d-t"></span><span class="d-u"></span></div></div></div></div></div><div class="pz"><div class="dsp" data-gira role="img" aria-label="Display NFC de pie girando en 3D"><span class="nfc-s"></span><div class="nfc-lev"><div class="d-rot"><div class="d-pan"><span class="d-c" style="transform:translateZ(calc(var(--e)*-0.6))"></span><span class="d-c" style="transform:translateZ(calc(var(--e)*0))"></span><span class="d-c" style="transform:translateZ(calc(var(--e)*0.6))"></span><span class="d-b"></span><span class="d-f"><i></i></span></div><div class="d-base"><span class="d-e a"></span><span class="d-e l"></span><span class="d-e r"></span><span class="d-t"></span><span class="d-u"></span></div></div></div></div></div></div>
-        <div class="fbody">
-          <p class="ftag" data-en="Format 02">Formato 02</p>
-          <h3 data-en="Standing display">Display de pie</h3>
-          <p data-en="For counters, tables and reception desks. It's visible from across the room and needs no explanation: people get right away that this is where the review goes.">Para mostrador, mesa o recepción. Se ve de lejos y no hay que explicarlo: la gente entiende de una que ahí se deja la reseña.</p>
-        </div>
-      </div>
-      <div class="fcard t3">
-        <div class="pic"><div class="rf" aria-hidden="true"><div class="nfc neg"><span class="nfc-s"></span><div class="nfc-lev"><div class="nfc-rot"><span class="nfc-c" style="transform:translateZ(calc(var(--e)*-0.7))"></span><span class="nfc-c" style="transform:translateZ(calc(var(--e)*0))"></span><span class="nfc-c" style="transform:translateZ(calc(var(--e)*0.7))"></span><span class="nfc-b"></span><span class="nfc-f"><i></i></span></div></div></div></div><div class="pz"><div class="nfc neg" data-gira role="img" aria-label="Placa NFC negra girando en 3D"><span class="nfc-s"></span><div class="nfc-lev"><div class="nfc-rot"><span class="nfc-c" style="transform:translateZ(calc(var(--e)*-0.7))"></span><span class="nfc-c" style="transform:translateZ(calc(var(--e)*0))"></span><span class="nfc-c" style="transform:translateZ(calc(var(--e)*0.7))"></span><span class="nfc-b"></span><span class="nfc-f"><i></i></span></div></div></div></div></div>
-        <div class="fbody">
-          <p class="ftag" data-en="Format 03">Formato 03</p>
-          <h3 data-en="Black plaque">Placa negra</h3>
-          <p data-en="For spaces where white feels out of place. Same function, more restrained finish, made for clinics, hotels and high-end businesses.">Para locales donde el blanco desentona. Misma función, acabado más sobrio, pensada para clínicas, hoteles y negocios de gama alta.</p>
-        </div>
-      </div>
-      <div class="fcard t4">
-        <div class="pic"><div class="rf" aria-hidden="true"><div class="nfc ig"><span class="nfc-s"></span><div class="nfc-lev"><div class="nfc-rot"><span class="nfc-c" style="transform:translateZ(calc(var(--e)*-0.7))"></span><span class="nfc-c" style="transform:translateZ(calc(var(--e)*0))"></span><span class="nfc-c" style="transform:translateZ(calc(var(--e)*0.7))"></span><span class="nfc-b"><i></i></span><span class="nfc-f"><i></i></span></div></div></div></div><div class="pz"><div class="nfc ig" data-gira role="img" aria-label="Placa NFC de Instagram girando en 3D"><span class="nfc-s"></span><div class="nfc-lev"><div class="nfc-rot"><span class="nfc-c" style="transform:translateZ(calc(var(--e)*-0.7))"></span><span class="nfc-c" style="transform:translateZ(calc(var(--e)*0))"></span><span class="nfc-c" style="transform:translateZ(calc(var(--e)*0.7))"></span><span class="nfc-b"><i></i></span><span class="nfc-f"><i></i></span></div></div></div></div></div>
-        <div class="fbody">
-          <p class="ftag" data-en="Format 04">Formato 04</p>
-          <h3 data-en="Instagram plaque">Placa de Instagram</h3>
-          <p data-en="Same tap, different destination: it takes the customer straight to your profile. It works alongside the review plaque — reviews build trust, the profile keeps the customer coming back.">El mismo toque, otro destino: lleva al cliente directo a su perfil. Funciona junto a la placa de reseñas: la reseña da confianza, el perfil mantiene al cliente cerca.</p>
-        </div>
-      </div>
-      </div>
-    </div>
-
-    <div class="shell">
-    <div class="hbar">
-      <button class="harrow" id="hPrev" type="button" aria-label="Formato anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
-      <span class="hhint" data-en="Drag">Arrastre</span>
-      <button class="harrow" id="hNext" type="button" aria-label="Formato siguiente"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
-    </div>
-
-    <div class="hcta">
-      <div>
-        <b data-en="Not sure which one fits?">¿No sabe cuál le sirve?</b>
-        <span data-en="Where the customer stands, where they pay, how long they wait. That's what decides the format — not the catalogue.">Dónde se para el cliente, dónde paga, cuánto espera. Eso decide el formato, no el catálogo.</span>
-      </div>
-      <a target="_blank" rel="noopener" data-wa-en="https://wa.me/50662984906?text=Hi%2C%20I%27m%20interested%20in%20the%20NFC%20plaques%20for%20Google%20reviews." class="btn btn-solid" href="https://wa.me/50662984906?text=Hola%2C%20me%20interesan%20las%20placas%20NFC%20para%20rese%C3%B1as%20de%20Google." data-en="Talk to us on WhatsApp">Hablemos por WhatsApp</a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ LA PLACA POR DENTRO ============ -->
-<section class="sec capas" id="por-dentro">
-  <div class="cap-pin"><div class="shell">
-    <div class="cap-head"><div><p class="eyebrow" data-en="On the inside">Por dentro</p>
-    <h2 data-en="It looks like a card. Inside, there is an antenna.">Parece una tarjeta. Adentro hay una antena.</h2></div>
-    <p data-en="When someone brings their phone close, the copper coil wakes the chip up and the form opens by itself. Nothing to charge, nothing to install.">Cuando alguien acerca el teléfono, el cobre despierta al chip y el formulario se abre solo. No hay nada que cargar ni que instalar.</p></div>
-    <div class="cap-st" id="capSt"><div class="cap-cv"><canvas id="capCv" width="700" height="902" role="img" aria-label="Placa NFC separándose en seis capas"></canvas><i id="capDot"></i></div>
-    <svg class="cap-ln" id="capLn" aria-hidden="true"></svg><ol class="cap-li" id="capLi"><li><b data-en="Acrylic">Acrílico</b><span data-en="Takes the scuffs, dust and spills of a real counter.">Aguanta el roce, el polvo y los derrames del mostrador.</span></li><li><b data-en="Your design">Su diseño</b><span data-en="Printed with your brand, your colors and your logo.">Impreso con su marca, sus colores y su logo.</span></li><li><b data-en="Copper antenna and chip">Antena de cobre y chip</b><span data-en="No battery: it draws power from the phone that comes close.">Sin batería: toma la energía del teléfono que se acerca.</span></li><li><b data-en="Shielding layer">Capa aislante</b><span data-en="Lets it work on a metal register or card reader too.">Deja que funcione también sobre una caja o un datáfono de metal.</span></li><li><b data-en="Adhesive foam">Espuma adhesiva</b><span data-en="Settles onto surfaces that are not perfectly smooth.">Se acomoda a superficies que no son del todo lisas.</span></li><li><b data-en="Backing">Protector</b><span data-en="Peel it off when you stick it down, and it is ready.">Se retira en el momento de pegarla, y lista.</span></li></ol></div>
-  </div></div>
-</section>
-
-<!-- ============ FRICCIÓN ============ -->
-<section class="sec paper friction" id="nfc">
-  <div class="shell">
-    <div class="sec-head" data-rise>
-      <p class="eyebrow" data-en="The problem">El problema</p>
-      <h2 data-en="Between wanting to leave a review and actually leaving it, there are six steps.">Entre querer dejar una reseña y dejarla, hay seis pasos.</h2>
-      <p data-en="The customer is standing there, phone in hand, waiting for change. You have seconds of attention. Every screen in between is paid for in lost reviews.">El cliente está de pie, con el celular en la mano, esperando el vuelto. Tiene segundos de atención. Cada pantalla intermedia se paga en reseñas perdidas.</p>
-    </div>
-  </div>
-
-  <div class="fstage" id="fstage">
-    <div class="fsticky">
-      <div class="shell fgrid">
-
-        <div class="fphone">
-          <div class="fscreen">
-            <span class="num" id="fnum">1</span>
-            <span class="of"><span data-en="of 6 steps">de 6 pasos</span></span>
-            <span class="lbl" id="flbl">Abrir Google</span>
-            <span class="fbar"><i id="fbar"></i></span>
-            <div class="fwin">
-              <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></div>
-              <b data-en="One tap">Un solo toque</b>
-              <span data-en="The form opens already expanded, ready to write.">El formulario se abre desplegado, listo para escribir.</span>
-            </div>
-          </div>
-        </div>
-
-        <div>
-          <ol class="flist" id="flist">
-            <li><span class="n">01</span><span data-en="Open Google">Abrir Google</span></li>
-            <li><span class="n">02</span><span data-en="Type the business name">Escribir el nombre del negocio</span></li>
-            <li><span class="n">03</span><span data-en="Pick the right one from several">Elegir el correcto entre varios</span></li>
-            <li><span class="n">04</span><span data-en="Scroll through the whole profile">Bajar por todo el perfil</span></li>
-            <li><span class="n">05</span><span data-en="Find the review button">Encontrar el botón de reseñas</span></li>
-            <li><span class="n">06</span><span data-en="Tap the stars">Tocar las estrellas</span></li>
-          </ol>
-
-          <div class="fverdict">
-            <b data-en="With the system installed, one step.">Con el sistema instalado, un solo paso.</b>
-            <p data-en="The customer brings the phone close to the tag. No searching, no deciding, no navigating.">El cliente acerca el teléfono al tag. Sin buscar, sin decidir, sin navegar.</p>
-            <a target="_blank" rel="noopener" data-wa-en="https://wa.me/50662984906?text=Hi%2C%20I%27m%20interested%20in%20the%20NFC%20plaques%20for%20Google%20reviews." class="btn btn-solid" href="https://wa.me/50662984906?text=Hola%2C%20me%20interesan%20las%20placas%20NFC%20para%20rese%C3%B1as%20de%20Google." data-en="Talk to us on WhatsApp">Hablemos por WhatsApp</a>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CÓMO FUNCIONA ============ -->
-<section class="sec amberbg" id="como">
-  <div class="shell">
-    <div class="sec-head" data-rise>
-      <p class="eyebrow" data-en="How it works">Cómo funciona</p>
-      <h2 data-en="It's the same technology as the card reader you tap to pay.">Es la misma tecnología del datáfono donde pasa la tarjeta.</h2>
-      <p data-en="A contactless chip inside a plaque or a sticker. Nobody has to install an app, neither you nor your customer. And if a phone can't read NFC, the QR code does the same job.">Un chip sin contacto dentro de una placa o un adhesivo. Nadie tiene que instalar ninguna aplicación, ni usted ni su cliente. Y si el teléfono no lee NFC, el código QR hace lo mismo.</p>
-    </div>
-    <div class="grid3">
-      <div class="cell" data-rise>
-        <div class="badge">1</div>
-        <h3 data-en="We come to your business">Vamos a su local</h3>
-        <p data-en="We verify the review link on your Business Profile, program the tags and place them where they'll actually get used. We leave the system tested on site.">Verificamos el enlace de reseñas de su Perfil de Empresa, programamos los tags y los colocamos donde de verdad los van a usar. Dejamos el sistema probado en sitio.</p>
-      </div>
-      <div class="cell" data-rise>
-        <div class="badge">2</div>
-        <h3 data-en="Your team learns to mention it">Su equipo aprende a mencionarlo</h3>
-        <p data-en="A tag nobody mentions goes invisible within two weeks. We train your staff on the short line that makes the difference when closing the interaction.">Un tag que nadie menciona se vuelve invisible en dos semanas. Capacitamos a su personal en la frase corta que hace la diferencia al cerrar la atención.</p>
-      </div>
-      <div class="cell" data-rise>
-        <div class="badge">3</div>
-        <h3 data-en="We keep it alive">Nosotros lo mantenemos vivo</h3>
-        <p data-en="The tag's destination can be changed whenever you want without touching the tag. If Google moves something on their end, we fix it and you never even find out.">El destino del tag se cambia cuando quiera sin tocar el tag. Si Google mueve algo de su lado, lo corregimos nosotros y usted ni se entera.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ SERVICIO MENSUAL ============ -->
-<section class="sec" id="servicio">
-  <div class="shell">
-    <div class="plan-box" data-rise>
-      <div class="plan-side">
-        <p class="eyebrow" data-en="The monthly service">El servicio mensual</p>
-        <h2 data-en="It isn't maintenance. It's keeping the system alive.">No es mantenimiento. Es que el sistema siga existiendo.</h2>
-        <p data-en="The tags point to an address we operate. That's what lets the destination change without changing the tag, and what lets us fix things from here when something moves.">Los tags apuntan a una dirección que nosotros operamos. Eso es lo que permite cambiar el destino sin cambiar el tag, y lo que nos deja arreglar las cosas desde acá cuando algo se mueve.</p>
-      </div>
-      <ul class="plan-list">
-        <li><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-          <div><b data-en="Monthly report">Reporte mensual</b><span data-en="New reviews for the period, average rating and how it moved against the previous month.">Reseñas nuevas del período, calificación promedio y cómo cambió contra el mes anterior.</span></div></li>
-        <li><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-          <div><b data-en="Unlimited destination changes">Cambios de destino ilimitados</b><span data-en="Open a branch, rebuild your profile or point somewhere else. We change it and that's that.">Abre una sucursal, rehace su perfil o quiere apuntar a otro lado. Se cambia y listo.</span></div></li>
-        <li><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-          <div><b data-en="Guaranteed replacement">Reemplazo garantizado</b><span data-en="A damaged or stolen tag gets replaced at no cost.">Tag dañado o robado, se repone sin costo.</span></div></li>
-        <li><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-          <div><b data-en="Direct support">Soporte directo</b><span data-en="One channel, one person, a committed response time.">Un canal, una persona, tiempo de respuesta comprometido.</span></div></li>
-      </ul>
+      <div class="split-vis plas" data-rise><div class="plas-i" role="img" aria-label="Display de pie y placa adhesiva para reseñas de Google sobre un mostrador"><i class="a1"></i><i class="b1"></i><img class="a" src="img/portada/placa-pie-ancho.webp" width="786" height="1166" alt="" loading="lazy" decoding="async"><img class="b" src="img/portada/placa-adh-ancho.webp" width="800" height="744" alt="" loading="lazy" decoding="async"></div></div>
     </div>
   </div>
 </section>
 
 <!-- ============ SEO ============ -->
-<section class="sec paper" id="seo">
+<section class="sec cor " id="seo"><span class="anc" id="geo"></span>
   <div class="shell">
-    <div class="split flip">
+    <div class="split ">
       <div data-rise>
-        <p class="eyebrow" data-en="SEO">SEO · Posicionamiento en buscadores</p>
-        <h2 data-en="Advertising stops the day you stop paying. Positioning doesn't.">La pauta se apaga el día que deja de pagar. El posicionamiento no.</h2>
-        <p style="color:var(--muted);font-size:16.5px" data-en="Someone in your area is typing right now exactly what you sell. The question is whether they find you or the competitor three blocks away. We work on the site and on your Google profile so it's you.">Alguien en su zona está escribiendo ahora mismo justo lo que usted vende. La pregunta es si lo encuentra a usted o al competidor de tres cuadras. Trabajamos el sitio y su perfil de Google para que sea usted.</p>
-        <div class="cta-row" style="margin-top:30px">
-          <a target="_blank" rel="noopener" data-wa-en="https://wa.me/50662984906?text=Hi%2C%20I%27d%20like%20you%20to%20review%20my%20business%27s%20search%20ranking." class="btn btn-solid" href="https://wa.me/50662984906?text=Hola%2C%20quisiera%20que%20revisen%20el%20posicionamiento%20de%20mi%20negocio." data-en="Review my positioning">Revisar mi posicionamiento</a>
-        </div>
+        <p class="eyebrow" data-en="SEO &amp; GEO">SEO y GEO</p>
+        <h2 data-en="Get found on Google, and also when people ask an AI.">Que lo encuentren en Google y también cuando le preguntan a una IA.</h2>
+        <p class="baj" data-en="Advertising stops the day you stop paying. Positioning doesn't.">La pauta se apaga el día que deja de pagar. El posicionamiento no.</p>
+        <ul class="pts"><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7.4 12.4l3.1 3.1 6.2-6.6"/></svg><span data-en="&lt;b&gt;On Google (SEO):&lt;/b&gt; we tidy up your profile, improve your site and write what people actually search for."><b>En Google (SEO):</b> ordenamos su perfil, mejoramos su sitio y escribimos lo que la gente realmente busca.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7.4 12.4l3.1 3.1 6.2-6.6"/></svg><span data-en="&lt;b&gt;On AI (GEO):&lt;/b&gt; we make your business information clear and consistent everywhere, so an assistant can confirm it and cite it."><b>En la IA (GEO):</b> dejamos la información de su negocio clara e igual en todo lado, para que un asistente la pueda confirmar y citar.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7.4 12.4l3.1 3.1 6.2-6.6"/></svg><span data-en="&lt;b&gt;Every month:&lt;/b&gt; we show you which searches bring you people and what assistants say about you."><b>Cada mes:</b> le mostramos qué búsquedas le traen gente y qué responden los asistentes sobre usted.</span></li></ul>
+        <div class="cta-row"><a target="_blank" rel="noopener" data-wa-en="https://wa.me/50662984906?text=Hi%2C%20I%27d%20like%20you%20to%20review%20my%20business%27s%20search%20ranking." class="btn btn-solid" href="https://wa.me/50662984906?text=Hola%2C%20quisiera%20que%20revisen%20el%20posicionamiento%20de%20mi%20negocio." data-en="Review my positioning">Revisar mi posicionamiento</a></div>
       </div>
-      <div class="split-vis esc" data-rise><div class="lug" data-esc="seo"><div class="lug-p"><img src="img/escena/pana.webp" width="1000" height="1000" loading="lazy" decoding="async" alt="Un teléfono sobre el mostrador de una panadería">
+      <div class="split-vis esc dos" id="bus" data-rise><div class="lug ve" data-esc="seo"><div class="lug-p"><img src="img/escena/pana.webp" width="1000" height="1000" loading="lazy" decoding="async" alt="Un teléfono sobre el mostrador de una panadería">
 <div class="pant " style="transform:matrix3d(1.172265,0.02730876,0,0.0001037701,0.02886573,1.147872,0,2.331962e-05,0,0,1,0,355.13,136.97,0,1)"><div class="p-st" aria-hidden="true"><b>7:42</b><i></i><svg viewBox="0 0 46 14"><path d="M1 10h2.600v3H1zM5.200 7.500h2.600V13H5.200zM9.400 4.500H12V13H9.400zM13.600 1.500h2.600V13h-2.600z"/><path d="M22 6.200a8.500 8.500 0 0110 0l-1.400 1.900a6 6 0 00-7.200 0zM24.700 9.700a3.900 3.900 0 014.600 0L27 13z"/><rect x="36" y="2.500" width="9" height="9.500" rx="2.500"/></svg></div><div class="p-q"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.500 15.500L21 21"/></svg><span class="tipea" data-en="bakery near me">panadería cerca de mí</span></div>
 <div class="p-map" aria-hidden="true"><svg viewBox="0 0 300 172" preserveAspectRatio="xMidYMid slice"><rect width="300" height="172" fill="#E9EEF0"/><path d="M196-4h108v70l-64 26-44-34z" fill="#CBE6C9"/><path d="M-6 128c60-10 74 26 130 18s92-40 186-26v60H-6z" fill="#BFDDF2"/><g stroke="#fff" fill="none"><path d="M-6 40L306 74" stroke-width="13"/><path d="M84-6L62 178M222-6l-30 184" stroke-width="10"/><path d="M-6 96l312 14M140-6l-8 184" stroke-width="6"/></g></svg><em style="left:22%;top:66%"></em><em style="left:78%;top:36%"></em><em class="yo" style="left:47%;top:48%"><svg viewBox="0 0 24 30"><path d="M12 0a12 12 0 0112 12c0 8-12 18-12 18S0 20 0 12A12 12 0 0112 0z"/><circle cx="12" cy="12" r="4.600" fill="#fff"/></svg></em></div>
-<ol class="p-res"><li class="yo"><img src="img/escena/fachada-mini.webp" alt="" width="88" height="88" loading="lazy"><div><b data-en="Your Business">Su Negocio</b><p><u>★★★★★</u> 4,9</p><p class="ok" data-en="Open now · 200 m away">Abierto · a 200 m</p></div></li><li><s></s><div><b data-en="Another bakery">Otra panadería</b><p>★★★★ 4,1</p></div></li><li><s></s><div><b data-en="Another bakery">Otra panadería</b><p>★★★ 3,8</p></div></li></ol></div></div></div>
-<p class="giros-n" data-en="Illustrative example of a Google search.">Ejemplo ilustrativo de una búsqueda en Google.</p></div>
-    </div>
-    <div class="caps caps-row" data-rise>
-          <div class="cap"><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-            <div><b data-en="Local search first">Primero la búsqueda local</b><span data-en="Your Google Business profile complete, with categories, hours, photos and the right service area. It's what decides the map results.">Su perfil de Google Business completo, con categorías, horarios, fotos y zona de servicio correcta. Es lo que decide los resultados del mapa.</span></div></div>
-          <div class="cap"><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-            <div><b data-en="Technical groundwork">Base técnica</b><span data-en="Speed, mobile layout, titles, descriptions and structured data. The things a search engine reads before it reads your words.">Velocidad, diseño móvil, títulos, descripciones y datos estructurados. Lo que un buscador lee antes de leer sus palabras.</span></div></div>
-          <div class="cap"><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-            <div><b data-en="Content that answers">Contenido que responde</b><span data-en="Pages written around what people actually type, not around what sounds nice in a brochure.">Páginas escritas alrededor de lo que la gente realmente escribe, no de lo que suena bonito en un folleto.</span></div></div>
-          <div class="cap"><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-            <div><b data-en="Measured every month">Medido cada mes</b><span data-en="Which searches bring you people, which positions moved and what we're working on next. No vanity numbers.">Qué búsquedas le traen gente, qué posiciones se movieron y en qué vamos a trabajar. Sin números de adorno.</span></div></div>
-        </div>
-  </div>
-</section>
-
-<!-- ============ GEO ============ -->
-<section class="sec" id="geo">
-  <div class="shell">
-    <div class="split">
-      <div data-rise>
-        <p class="eyebrow" data-en="GEO · Generative Engine Optimization">GEO · Visibilidad en inteligencia artificial</p>
-        <h2 data-en="More and more people ask an AI instead of searching. It answers with a handful of names.">Cada vez más gente le pregunta a una IA en vez de buscar. Y la IA contesta con un puñado de nombres.</h2>
-        <p style="color:var(--muted);font-size:16.5px" data-en="When someone asks an assistant where to eat, where to get their car fixed or who does a job in their town, the answer is a short list. GEO is the work of making sure your business is on it, described the way you'd describe it.">Cuando alguien le pregunta a un asistente dónde comer, dónde arreglar el carro o quién hace un trabajo en su cantón, la respuesta es una lista corta. GEO es el trabajo de que su negocio esté en esa lista, y descrito como usted lo describiría.</p>
-        <div class="cta-row" style="margin-top:30px">
-          <a target="_blank" rel="noopener" data-wa-en="https://wa.me/50662984906?text=Hi%2C%20I%27d%20like%20to%20know%20what%20AI%20says%20about%20my%20business." class="btn btn-solid" href="https://wa.me/50662984906?text=Hola%2C%20quisiera%20saber%20qu%C3%A9%20dice%20la%20IA%20sobre%20mi%20negocio." data-en="See what the AI says about you">Ver qué dice la IA de usted</a>
-        </div>
-      </div>
-      <div class="split-vis esc" data-rise><div class="lug" data-esc="geo"><div class="lug-p"><img src="img/escena/geo_c.webp" width="1000" height="1000" loading="lazy" decoding="async" alt="La respuesta de un asistente de IA grabada en una placa de vidrio" class="cl"><img src="img/escena/geo_o.webp" width="1000" height="1000" loading="lazy" decoding="async" alt="" class="os"><div class="losa" style="transform:matrix3d(1.08395,-0.02021281,0,-6.906568e-05,0.01790825,1.146137,0,3.581888e-05,0,0,1,0,160.86,220.49,0,1)"><p class="lq" data-en="Where can I get fresh bread near downtown?">¿Dónde consigo pan fresco cerca del centro?</p>
+<ol class="p-res"><li class="yo"><img src="img/escena/fachada-mini.webp" alt="" width="88" height="88" loading="lazy"><div><b data-en="Your Business">Su Negocio</b><p><u>★★★★★</u> 4,9</p><p class="ok" data-en="Open now · 200 m away">Abierto · a 200 m</p></div></li><li><s></s><div><b data-en="Another bakery">Otra panadería</b><p>★★★★ 4,1</p></div></li><li><s></s><div><b data-en="Another bakery">Otra panadería</b><p>★★★ 3,8</p></div></li></ol></div></div></div><div class="lug" data-esc="geo"><div class="lug-p"><img src="img/escena/geo_c.webp" width="1000" height="1000" loading="lazy" decoding="async" alt="La respuesta de un asistente de IA grabada en una placa de vidrio" class="cl"><img src="img/escena/geo_o.webp" width="1000" height="1000" loading="lazy" decoding="async" alt="" class="os"><div class="losa" style="transform:matrix3d(1.08395,-0.02021281,0,-6.906568e-05,0.01790825,1.146137,0,3.581888e-05,0,0,1,0,160.86,220.49,0,1)"><p class="lq" data-en="Where can I get fresh bread near downtown?">¿Dónde consigo pan fresco cerca del centro?</p>
 <p class="la"><span data-en="The most mentioned nearby is">El que más mencionan cerca es</span> <em data-en="Your Business">Su Negocio</em><span data-en=": bread baked every morning, open since 6 a.m.">: pan horneado cada mañana, abre desde las 6 a. m.</span></p>
 <p class="lf"><svg viewBox="0 0 24 24"><path d="M10 14a5 5 0 007 0l3-3a5 5 0 00-7-7l-1.500 1.500M14 10a5 5 0 00-7 0l-3 3a5 5 0 007 7l1.500-1.500"/></svg><span data-en="Source: yourbusiness.cr">Fuente: sunegocio.cr</span></p></div></div></div>
-<p class="giros-n" data-en="Illustrative example of an AI assistant's answer.">Ejemplo ilustrativo de la respuesta de un asistente de IA.</p></div>
+<div class="giros" role="group" aria-label="Dónde lo encuentran"><button type="button" aria-pressed="true" data-en="On Google">En Google</button><button type="button" aria-pressed="false" data-en="On AI">En la IA</button></div>
+<p class="giros-n ve" data-en="Illustrative example of a Google search.">Ejemplo ilustrativo de una búsqueda en Google.</p><p class="giros-n" data-en="Illustrative example of an AI assistant's answer.">Ejemplo ilustrativo de la respuesta de un asistente de IA.</p></div>
     </div>
-    <div class="caps caps-row" data-rise>
-          <div class="cap"><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-            <div><b data-en="Information a model can quote">Información que un modelo pueda citar</b><span data-en="Clear, structured, consistent data across your site, your Google profile and your directories. Models repeat what they can verify in more than one place.">Datos claros, estructurados y consistentes entre su sitio, su perfil de Google y los directorios. Los modelos repiten lo que pueden confirmar en más de un lado.</span></div></div>
-          <div class="cap"><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-            <div><b data-en="Written as answers">Escrito en forma de respuesta</b><span data-en="Pages that resolve a real question in a few lines. That's the shape an assistant can lift and cite.">Páginas que resuelven una pregunta real en pocas líneas. Esa es la forma que un asistente puede tomar y citar.</span></div></div>
-          <div class="cap"><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-            <div><b data-en="Reviews feed this too">Las reseñas también alimentan esto</b><span data-en="What your customers wrote is part of what the model reads about you. This is where the review work and this one meet.">Lo que escribieron sus clientes es parte de lo que el modelo lee sobre usted. Aquí se juntan el trabajo de reseñas y este.</span></div></div>
-          <div class="cap"><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-            <div><b data-en="We check what they say about you">Revisamos qué dicen de usted</b><span data-en="Every month we ask the main assistants the questions your customers would ask, and we show you the answers exactly as they came back.">Cada mes le preguntamos a los principales asistentes lo que preguntaría su cliente, y le mostramos las respuestas tal como salieron.</span></div></div>
-        </div>
   </div>
 </section>
 
 <!-- ============ AUTOMATIZACIÓN CON IA ============ -->
-<section class="sec paper" id="ia">
+<section class="sec cor paper" id="ia">
   <div class="shell">
     <div class="split flip">
       <div data-rise>
         <p class="eyebrow" data-en="AI &amp; automation">Automatización con IA</p>
         <h2 data-en="Every unanswered message is a customer who went to the next place.">Cada mensaje sin responder es un cliente que se fue al siguiente local.</h2>
-        <p style="color:var(--muted);font-size:16.5px" data-en="You can't be on WhatsApp while you're cutting hair, plating food or fixing a car. We set up an agent that answers in your voice, knows your prices and hours, and never leaves anyone on read.">Usted no puede estar en WhatsApp mientras corta el pelo, emplata un plato o repara un carro. Montamos un agente que contesta con su forma de hablar, conoce sus precios y horarios, y no deja a nadie en visto.</p>
-        <div class="cta-row" style="margin-top:30px">
-          <a target="_blank" rel="noopener" data-wa-en="https://wa.me/50662984906?text=Hi%2C%20I%27d%20like%20to%20see%20the%20automation%20applied%20to%20my%20case." class="btn btn-solid" href="https://wa.me/50662984906?text=Hola%2C%20quisiera%20ver%20la%20automatizaci%C3%B3n%20con%20mi%20caso." data-en="See it with your case">Verlo con su caso</a>
-        </div>
+        <p class="baj" data-en="An agent on your WhatsApp that answers in your voice and knows your prices and hours.">Un agente en su WhatsApp que contesta con su forma de hablar y conoce sus precios y horarios.</p>
+        <ul class="pts"><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7.4 12.4l3.1 3.1 6.2-6.6"/></svg><span data-en="&lt;b&gt;Answers the usual questions:&lt;/b&gt; hours, prices, address and availability."><b>Responde lo de siempre:</b> horarios, precios, dirección y disponibilidad.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7.4 12.4l3.1 3.1 6.2-6.6"/></svg><span data-en="&lt;b&gt;Books and reminds:&lt;/b&gt; it takes the appointment and sends the reminder."><b>Agenda y recuerda:</b> toma la cita y manda el recordatorio.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7.4 12.4l3.1 3.1 6.2-6.6"/></svg><span data-en="&lt;b&gt;Hands over when it should:&lt;/b&gt; it doesn't invent answers."><b>Le pasa la conversación cuando toca:</b> no inventa respuestas.</span></li></ul>
+        <div class="cta-row"><a target="_blank" rel="noopener" data-wa-en="https://wa.me/50662984906?text=Hi%2C%20I%27d%20like%20to%20see%20the%20automation%20applied%20to%20my%20case." class="btn btn-solid" href="https://wa.me/50662984906?text=Hola%2C%20quisiera%20ver%20la%20automatizaci%C3%B3n%20con%20mi%20caso." data-en="See it with your case">Verlo con su caso</a></div>
       </div>
       <div class="split-vis esc" data-rise><div class="lug" data-esc="ia"><div class="lug-p"><img src="img/escena/barb.webp" width="1000" height="1000" loading="lazy" decoding="async" alt="Barbería" class="lz v"><img src="img/escena/rest.webp" width="1000" height="1000" loading="lazy" decoding="async" alt="Restaurante" class="lz"><img src="img/escena/clin.webp" width="1000" height="1000" loading="lazy" decoding="async" alt="Clínica" class="lz"><img src="img/escena/tall.webp" width="1000" height="1000" loading="lazy" decoding="async" alt="Taller" class="lz"><div class="pant ch" id="chatP" data-m='["matrix3d(1.045912,-0.02392351,0,-9.08132e-05,-0.00377238,1.114828,0,2.256722e-05,0,0,1,0,342.72,140.61,0,1)", "matrix3d(1.168549,0.02459314,0,9.335377e-05,0.02704283,1.146001,0,2.314193e-05,0,0,1,0,335.28,137.17,0,1)", "matrix3d(1.03623,-0.02648438,0,-0.0001006379,-0.0053767,1.113228,0,2.262996e-05,0,0,1,0,344.13,140.78,0,1)", "matrix3d(1.168561,0.02459354,0,9.33566e-05,0.0270773,1.146051,0,2.319926e-05,0,0,1,0,325.12,137.17,0,1)"]' style="transform:matrix3d(1.045912,-0.02392351,0,-9.08132e-05,-0.00377238,1.114828,0,2.256722e-05,0,0,1,0,342.72,140.61,0,1)"><div class="p-st" aria-hidden="true"><b>8:26</b><i></i><svg viewBox="0 0 46 14"><path d="M1 10h2.600v3H1zM5.200 7.500h2.600V13H5.200zM9.400 4.500H12V13H9.400zM13.600 1.500h2.600V13h-2.600z"/><path d="M22 6.200a8.500 8.500 0 0110 0l-1.400 1.900a6 6 0 00-7.200 0zM24.700 9.700a3.900 3.900 0 014.600 0L27 13z"/><rect x="36" y="2.500" width="9" height="9.500" rx="2.500"/></svg></div><div class="chat" id="chatIA" aria-live="polite"><div class="chat-top"><span class="av" id="chatAv">SN</span><span><b data-en="Your business">Su negocio</b><span data-en="online">en línea</span></span></div><div class="hilo" id="hilo"></div><div class="chat-in" aria-hidden="true"><span data-en="Message">Mensaje</span><i><svg viewBox="0 0 24 24"><path d="M4 12l16-8-5 16-3-7z"/></svg></i></div></div></div></div></div>
 <div class="giros" id="giros" role="group" aria-label="Tipo de negocio"></div>
 <p class="giros-n" data-en="Sample conversations. Pick a type of business.">Conversaciones de ejemplo. Escoja un tipo de negocio.</p></div>
     </div>
-    <div class="caps caps-row" data-rise>
-          <div class="cap"><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-            <div><b data-en="Answers the usual questions">Responde lo de siempre</b><span data-en="Hours, prices, address, availability, what's included. The same ten questions you answer every single day.">Horarios, precios, dirección, disponibilidad, qué incluye. Las mismas diez preguntas que contesta todos los días.</span></div></div>
-          <div class="cap"><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-            <div><b data-en="Books and reminds">Agenda y recuerda</b><span data-en="It takes the appointment, drops it into your calendar and sends the reminder before the time. Fewer no-shows.">Toma la cita, la mete en su calendario y manda el recordatorio antes de la hora. Menos gente que no llega.</span></div></div>
-          <div class="cap"><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-            <div><b data-en="Hands over when it should">Le pasa la conversación cuando toca</b><span data-en="A complaint, a special order, an odd case: it stops and calls you in. It doesn't invent answers.">Un reclamo, un pedido especial, un caso raro: se detiene y lo llama a usted. No inventa respuestas.</span></div></div>
-          <div class="cap"><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-            <div><b data-en="Plugs into what you already use">Se conecta con lo que ya usa</b><span data-en="WhatsApp Business API, your calendar, your spreadsheet or your point of sale. We build the bridge.">WhatsApp Business API, su calendario, su hoja de cálculo o su punto de venta. Nosotros armamos el puente.</span></div></div>
-        </div>
   </div>
 </section>
 
 <!-- ============ CAMPAÑAS DE META ============ -->
-<section class="sec" id="campanas">
+<section class="sec cor " id="campanas">
   <div class="shell">
-    <div class="split">
+    <div class="split ">
       <div data-rise>
-        <p class="eyebrow" data-en="Paid advertising">Publicidad pagada · Meta y Google Ads</p>
-        <h2 data-en="Two different jobs: catching people who aren't looking, and catching people who already are.">Dos trabajos distintos: alcanzar al que no está buscando, y al que ya está buscando.</h2>
-        <p style="color:var(--muted);font-size:16.5px" data-en="On Facebook and Instagram you interrupt someone scrolling, so the piece has to earn the stop. On Google you appear for someone already typing what you sell, so what matters is the offer and the landing page. We run both, and we produce the content ourselves instead of handing that part back to you.">En Facebook e Instagram usted interrumpe a alguien que va pasando, así que la pieza tiene que ganarse la pausa. En Google aparece ante alguien que ya está escribiendo lo que usted vende, y ahí lo que pesa es la oferta y la página de destino. Manejamos las dos, y el contenido lo producimos nosotros en vez de devolverle esa parte.</p>
-        <div class="cta-row" style="margin-top:30px">
-          <a target="_blank" rel="noopener" data-wa-en="https://wa.me/50662984906?text=Hi%2C%20I%27d%20like%20to%20plan%20advertising%20for%20my%20business." class="btn btn-solid" href="https://wa.me/50662984906?text=Hola%2C%20quisiera%20planear%20la%20publicidad%20de%20mi%20negocio." data-en="Plan my advertising">Planear mi publicidad</a>
-        </div>
+        <p class="eyebrow" data-en="Paid advertising">Publicidad pagada</p>
+        <h2 data-en="We reach people who aren't looking for you and people who already are.">Llegamos a quien no lo está buscando y a quien ya lo busca.</h2>
+        <p class="baj" data-en="Ads on Facebook, Instagram and Google, with the content produced by us.">Anuncios en Facebook, Instagram y Google, con el contenido producido por nosotros.</p>
+        <ul class="pts"><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7.4 12.4l3.1 3.1 6.2-6.6"/></svg><span data-en="&lt;b&gt;Content included:&lt;/b&gt; photo, short video and copy, shot at your business."><b>Contenido incluido:</b> foto, video corto y textos, grabados en su local.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7.4 12.4l3.1 3.1 6.2-6.6"/></svg><span data-en="&lt;b&gt;The accounts are yours:&lt;/b&gt; if we stop working together, they stay with you."><b>Las cuentas son suyas:</b> si dejamos de trabajar juntos, se quedan con usted.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7.4 12.4l3.1 3.1 6.2-6.6"/></svg><span data-en="&lt;b&gt;Clear numbers:&lt;/b&gt; what was spent, how many people wrote and what each contact cost."><b>Números claros:</b> qué se gastó, cuánta gente escribió y cuánto costó cada contacto.</span></li></ul>
+        <p class="nota" data-en="The ad budget paid to Meta or Google is separate.">La pauta que se paga a Meta o Google va aparte.</p><div class="cta-row"><a target="_blank" rel="noopener" data-wa-en="https://wa.me/50662984906?text=Hi%2C%20I%27d%20like%20to%20plan%20advertising%20for%20my%20business." class="btn btn-solid" href="https://wa.me/50662984906?text=Hola%2C%20quisiera%20planear%20la%20publicidad%20de%20mi%20negocio." data-en="Plan my advertising">Planear mi publicidad</a></div>
       </div>
       <div class="split-vis esc" data-rise><div class="lug" data-esc="ads"><div class="lug-p"><div class="cap-l v"><img src="img/escena/sofa.webp" width="1000" height="1000" loading="lazy" decoding="async" alt="Un teléfono en la mesa de una sala, de noche">
 <div class="pant " style="transform:matrix3d(1.03623,-0.02648438,0,-0.0001006379,-0.0053767,1.113228,0,2.262996e-05,0,0,1,0,344.13,140.78,0,1)"><div class="p-st" aria-hidden="true"><b>9:15</b><i></i><svg viewBox="0 0 46 14"><path d="M1 10h2.600v3H1zM5.200 7.500h2.600V13H5.200zM9.400 4.500H12V13H9.400zM13.600 1.500h2.600V13h-2.600z"/><path d="M22 6.200a8.500 8.500 0 0110 0l-1.400 1.900a6 6 0 00-7.200 0zM24.700 9.700a3.900 3.900 0 014.600 0L27 13z"/><rect x="36" y="2.500" width="9" height="9.500" rx="2.500"/></svg></div><div class="p-feed"><div class="fd g"><i></i><s></s><s></s></div><div class="fd ad"><div class="fh"><i>SN</i><span><b data-en="Your business">Su negocio</b><small data-en="Sponsored">Publicidad</small></span></div><img src="img/escena/maracuya.webp" width="600" height="700" alt="Cheesecake de maracuyá" loading="lazy"><div class="fc"><b data-en="Order today, pick it up Saturday">Pida hoy y retírelo el sábado</b><span data-en="See cakes">Ver pasteles</span></div></div><div class="fd g"><i></i><s></s><s></s></div></div></div></div>
@@ -2105,26 +1952,14 @@ footer .mov{background:none;border:0;padding:12px 2px;font:inherit;color:inherit
 <div class="giros" id="advis" role="group" aria-label="Tipo de anuncio"><button type="button" aria-pressed="true" data-en="Facebook and Instagram">Facebook e Instagram</button><button type="button" aria-pressed="false">Google</button></div>
 <p class="giros-n" data-en="Sample ads. Pick where they show up.">Anuncios de ejemplo. Escoja dónde aparecen.</p></div>
     </div>
-    <div class="caps caps-row" data-rise>
-          <div class="cap"><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-            <div><b data-en="We produce the content">Creamos el contenido</b><span data-en="Photo, short vertical video and the copy that goes with it. Shot at your business, with your product.">Foto, video vertical corto y los textos que lo acompañan. Grabado en su local, con su producto.</span></div></div>
-          <div class="cap"><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-            <div><b data-en="Meta and Google Ads">Meta y Google Ads</b><span data-en="Audiences and budget on Facebook and Instagram; search, maps and keywords on Google. We test versions and keep the one that performs.">Públicos y presupuesto en Facebook e Instagram; búsqueda, mapas y palabras clave en Google. Probamos versiones y dejamos la que funciona.</span></div></div>
-          <div class="cap"><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-            <div><b data-en="The accounts stay yours">Las cuentas quedan a su nombre</b><span data-en="We work inside your Business Manager and your Google Ads account. If one day we stop working together, the accounts and their history stay with you.">Trabajamos dentro de su Business Manager y su cuenta de Google Ads. Si un día dejamos de trabajar juntos, las cuentas y su historial se quedan con usted.</span></div></div>
-          <div class="cap"><svg class="tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 10.5l4 4 8-9"/></svg>
-            <div><b data-en="Numbers in plain words">Números en palabras claras</b><span data-en="What was spent, how many wrote in, what it cost to get each one. No charts nobody knows how to read.">Qué se gastó, cuánta gente escribió y cuánto costó cada uno. Sin gráficos que nadie sabe leer.</span></div></div>
-        </div>
   </div>
 </section>
 
 <!-- ============ CIERRE ============ -->
-<section class="sec" id="tecnologia"><div class="wrap tec-h"><p class="eyebrow" data-en="Technology">Tecnología</p><h2 data-en="The tools behind the work.">Las herramientas detrás del trabajo.</h2></div>
-<div class="tec"><ul class="tec-r"><li><div class="tc"><span class="lg google-ads"><img src="img/marcas/google-ads.webp" alt="" loading="lazy"></span><span class="tc-t"><b>Google Ads</b><span data-en="Search ads">Anuncios en el buscador</span></span></div></li><li><div class="tc"><span class="lg claude"><img src="img/marcas/claude.webp" alt="" loading="lazy"></span><span class="tc-t"><b>Claude</b><span data-en="Strategy and AI assistants">Estrategia y asistentes de IA</span></span></div></li><li><div class="tc"><span class="lg meta"><img src="img/marcas/meta.webp" alt="" loading="lazy"></span><span class="tc-t"><b>Meta</b><span data-en="Facebook and Instagram">Facebook e Instagram</span></span></div></li><li><div class="tc"><span class="lg elevenlabs"><img class="c" src="img/marcas/elevenlabs-claro.webp" alt="ElevenLabs" loading="lazy"><img class="o" src="img/marcas/elevenlabs-oscuro.webp" alt="ElevenLabs" loading="lazy"></span><span class="tc-t"><span data-en="Voices for video">Voces para video</span></span></div></li><li><a class="tc" href="https://www.google.com/analytics" target="_blank" rel="noopener"><span class="lg analytics"><img src="img/marcas/analytics.webp" alt="" loading="lazy"></span><span class="tc-t"><b>Google Analytics</b><span data-en="Visits and results">Visitas y resultados</span></span></a></li><li><div class="tc"><span class="lg openai"><img class="c" src="img/marcas/openai-claro.webp" alt="" loading="lazy"><img class="o" src="img/marcas/openai-oscuro.webp" alt="" loading="lazy"></span><span class="tc-t"><b>OpenAI</b><span data-en="AI images and video">Imagen y video con IA</span></span></div></li><li><div class="tc"><span class="lg search-console"><img src="img/marcas/search-console.webp" alt="" loading="lazy"></span><span class="tc-t"><b>Search Console</b><span data-en="Position on Google">Posición en Google</span></span></div></li><li><div class="tc"><span class="lg github"><img class="c" src="img/marcas/github-claro.webp" alt="" loading="lazy"><img class="o" src="img/marcas/github-oscuro.webp" alt="" loading="lazy"></span><span class="tc-t"><b>GitHub</b><span data-en="The code behind your site">El código de su sitio</span></span></div></li></ul><ul class="tec-r" aria-hidden="true"><li><div class="tc"><span class="lg google-ads"><img src="img/marcas/google-ads.webp" alt="" loading="lazy"></span><span class="tc-t"><b>Google Ads</b><span data-en="Search ads">Anuncios en el buscador</span></span></div></li><li><div class="tc"><span class="lg claude"><img src="img/marcas/claude.webp" alt="" loading="lazy"></span><span class="tc-t"><b>Claude</b><span data-en="Strategy and AI assistants">Estrategia y asistentes de IA</span></span></div></li><li><div class="tc"><span class="lg meta"><img src="img/marcas/meta.webp" alt="" loading="lazy"></span><span class="tc-t"><b>Meta</b><span data-en="Facebook and Instagram">Facebook e Instagram</span></span></div></li><li><div class="tc"><span class="lg elevenlabs"><img class="c" src="img/marcas/elevenlabs-claro.webp" alt="ElevenLabs" loading="lazy"><img class="o" src="img/marcas/elevenlabs-oscuro.webp" alt="ElevenLabs" loading="lazy"></span><span class="tc-t"><span data-en="Voices for video">Voces para video</span></span></div></li><li><a tabindex="-1" class="tc" href="https://www.google.com/analytics" target="_blank" rel="noopener"><span class="lg analytics"><img src="img/marcas/analytics.webp" alt="" loading="lazy"></span><span class="tc-t"><b>Google Analytics</b><span data-en="Visits and results">Visitas y resultados</span></span></a></li><li><div class="tc"><span class="lg openai"><img class="c" src="img/marcas/openai-claro.webp" alt="" loading="lazy"><img class="o" src="img/marcas/openai-oscuro.webp" alt="" loading="lazy"></span><span class="tc-t"><b>OpenAI</b><span data-en="AI images and video">Imagen y video con IA</span></span></div></li><li><div class="tc"><span class="lg search-console"><img src="img/marcas/search-console.webp" alt="" loading="lazy"></span><span class="tc-t"><b>Search Console</b><span data-en="Position on Google">Posición en Google</span></span></div></li><li><div class="tc"><span class="lg github"><img class="c" src="img/marcas/github-claro.webp" alt="" loading="lazy"><img class="o" src="img/marcas/github-oscuro.webp" alt="" loading="lazy"></span><span class="tc-t"><b>GitHub</b><span data-en="The code behind your site">El código de su sitio</span></span></div></li></ul></div></section>
 <section class="close" id="contacto">
   <div class="shell">
     <h2 data-en="We'll look at your case, no strings attached.">Vemos su caso sin compromiso.</h2>
-    <p data-en="Tell us what kind of business you run and how many points of contact you have, and we'll tell you whether this is worth it for you. If it isn't, we'll say so.">Nos cuenta qué tipo de negocio tiene y cuántos puntos de atención maneja, y le decimos si esto le sirve. Si no le sirve, se lo decimos.</p>
+    <p data-en="Tell us what business you have and what you want to improve. If something isn't right for you, we'll say so.">Cuéntenos qué negocio tiene y qué quiere mejorar. Si algo no le sirve, se lo decimos.</p>
     <div class="cta-row">
       <a data-wa-en="https://wa.me/50662984906?text=Hi%2C%20I%27d%20like%20information%20about%20your%20services." class="btn btn-solid" href="https://wa.me/50662984906?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20sus%20servicios." target="_blank" rel="noopener" data-en="Message us on WhatsApp">Escribir por WhatsApp</a>
       <span class="cta-note">WhatsApp · 6298-4906</span>
@@ -2995,6 +2830,16 @@ window.JKentra = (function(){
 })();
 
 JKentra.usa('mezcla', false);
+
+/* ---------- posicionamiento: en Google o en la IA ---------- */
+(function(){
+  var v = document.getElementById('bus'); if (!v) return; var L = v.querySelectorAll('.lug'), B = v.querySelectorAll('.giros button'), N = v.querySelectorAll('.giros-n');
+  function pon(i){ [L, B, N].forEach(function(q){ [].forEach.call(q, function(e, k){ if (q === B) e.setAttribute('aria-pressed', k === i); else e.classList.toggle('ve', k === i); }); }); L[i].querySelectorAll('img').forEach(function(m){ m.loading = 'eager'; }); window.dispatchEvent(new Event('resize')); if (!reduce){ L[i].classList.remove('on'); void L[i].offsetWidth; L[i].classList.add('on'); } }
+  [].forEach.call(B, function(b, i){ b.addEventListener('click', function(){ pon(i); }); });
+  function hash(h){ if (h === '#geo') pon(1); else if (h === '#seo') pon(0); }
+  document.addEventListener('click', function(e){ var a = e.target.closest && e.target.closest('a[href="#geo"],a[href="#seo"]'); if (a) hash(a.getAttribute('href')); });
+  window.addEventListener('hashchange', function(){ hash(location.hash); }); hash(location.hash);
+})();
 </script>
 </body>
 </html>
